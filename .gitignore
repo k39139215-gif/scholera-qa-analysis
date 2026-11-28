@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.zip
+*.jsonl
+candidate_files/
+flows.md
+Interview-prep.md

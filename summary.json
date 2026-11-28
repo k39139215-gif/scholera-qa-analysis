@@ -1,0 +1,254 @@
+{
+  "by_feature": {
+    "assistant": {
+      "calls": 211,
+      "completion_tokens": 98562,
+      "models": {
+        "gemini-2.5-flash": 211
+      },
+      "prompt_tokens": 371336,
+      "statuses": {
+        "ok": 211
+      }
+    },
+    "grading": {
+      "calls": 906,
+      "completion_tokens": 355992,
+      "models": {
+        "gemini-2.5-pro": 906
+      },
+      "prompt_tokens": 5204124,
+      "statuses": {
+        "error_500": 43,
+        "ok": 834,
+        "timeout": 29
+      }
+    },
+    "quiz_generation": {
+      "calls": 116,
+      "completion_tokens": 296197,
+      "models": {
+        "gemini-2.5-pro": 116
+      },
+      "prompt_tokens": 475349,
+      "statuses": {
+        "error_500": 6,
+        "ok": 104,
+        "timeout": 6
+      }
+    },
+    "title_suggest": {
+      "calls": 1303,
+      "completion_tokens": 15488,
+      "models": {
+        "gemini-2.5-flash": 1303
+      },
+      "prompt_tokens": 163278,
+      "statuses": {
+        "ok": 1303
+      }
+    },
+    "tutor": {
+      "calls": 1284,
+      "completion_tokens": 386939,
+      "models": {
+        "gemini-2.5-flash": 1284
+      },
+      "prompt_tokens": 1980867,
+      "statuses": {
+        "ok": 1284
+      }
+    }
+  },
+  "cached_tokens": 0,
+  "completion_tokens": 1153178,
+  "course_ids": [
+    "c_ch201",
+    "c_cs310",
+    "c_ma140"
+  ],
+  "distinct_actors": 65,
+  "distinct_request_ids": 3820,
+  "grading": {
+    "adjacent_timestamp_ties": 64,
+    "assignments": 29,
+    "assignments_with_tied_successes": 28,
+    "calls_after_first_success_per_assignment": 805,
+    "distinct_success_hashes": 834,
+    "successes": 834,
+    "successes_per_assignment_range": [
+      22,
+      34
+    ]
+  },
+  "pro_attempts": {
+    "grading": {
+      "attempts": 906,
+      "failed_latency_ms_range": [
+        28035,
+        30997
+      ],
+      "failed_row_usage": {
+        "completion_tokens": 29043,
+        "prompt_tokens": 410338
+      },
+      "failure_then_success_pairs": 72,
+      "group_status_sequences": {
+        "error_500 -> ok": 43,
+        "ok": 762,
+        "timeout -> ok": 29
+      },
+      "groups": 834,
+      "pair_gap_ms_range": [
+        123,
+        396
+      ],
+      "pairs_with_equal_token_counts": 72,
+      "whole_second_timestamps_by_status": {
+        "ok": 834
+      }
+    },
+    "quiz_generation": {
+      "attempts": 116,
+      "failed_latency_ms_range": [
+        28090,
+        30802
+      ],
+      "failed_row_usage": {
+        "completion_tokens": 30941,
+        "prompt_tokens": 49193
+      },
+      "failure_then_success_pairs": 12,
+      "group_status_sequences": {
+        "error_500 -> ok": 6,
+        "ok": 92,
+        "timeout -> ok": 6
+      },
+      "groups": 104,
+      "pair_gap_ms_range": [
+        212,
+        399
+      ],
+      "pairs_with_equal_token_counts": 12,
+      "whole_second_timestamps_by_status": {
+        "ok": 104
+      }
+    }
+  },
+  "prompt_tokens": 8194954,
+  "quiz_generation": {
+    "course_hash_groups": 71,
+    "course_hash_groups_shared_by_professors": 10,
+    "families_starting_at_zero": 21,
+    "inferred_families": 21,
+    "inferred_family_size_range": [
+      3,
+      7
+    ],
+    "later_course_hash_calls": {
+      "by_course": {
+        "c_ch201": 33
+      },
+      "completion_tokens": 83266,
+      "prompt_tokens": 134204
+    },
+    "later_family_calls": {
+      "calls": 83,
+      "completion_tokens": 212161,
+      "prompt_tokens": 339771
+    },
+    "later_same_actor_course_hash_calls": 23,
+    "objects": 104,
+    "single_actor_and_course_families": 21,
+    "success_latency_ms_range": [
+      9069,
+      15895
+    ],
+    "success_usage": {
+      "completion_tokens": 265256,
+      "prompt_tokens": 426156
+    },
+    "successes": 104
+  },
+  "rows": 3820,
+  "rows_with_zero_cached_tokens": 3820,
+  "sha256_jsonl": "9f518f507ea18e3dd0eb71043c5c558d4b291be074dcb324038a4643d27055be",
+  "status_counts": {
+    "error_500": 49,
+    "ok": 3736,
+    "timeout": 35
+  },
+  "system_assistant": {
+    "calls_per_day": {
+      "2026-10-05": 11,
+      "2026-10-06": 12,
+      "2026-10-07": 15,
+      "2026-10-08": 12,
+      "2026-10-09": 13
+    },
+    "course_hash_groups": 1,
+    "first_utc_times": [
+      "02:07:00"
+    ],
+    "if_one_call_per_day": {
+      "additional_calls": 58,
+      "completion_tokens": 29696,
+      "prompt_tokens": 118784
+    },
+    "prompt_output_token_pairs": [
+      [
+        2048,
+        512
+      ]
+    ],
+    "status_counts": {
+      "ok": 63
+    },
+    "within_day_gaps_ms": [
+      11000
+    ]
+  },
+  "title_suggest": {
+    "actors": 4,
+    "burst_size_range": [
+      14,
+      26
+    ],
+    "calls_after_trailing_debounce_by_idle_ms": {
+      "1000": 234,
+      "10000": 65,
+      "30000": 65,
+      "500": 584,
+      "5000": 66,
+      "60000": 62,
+      "750": 342
+    },
+    "distinct_hashes": 1303,
+    "duration_ms_range": [
+      5093,
+      14950
+    ],
+    "median_burst_size": 20,
+    "one_final_call_per_30s_burst": {
+      "completion_tokens": 14764,
+      "prompt_tokens": 154921,
+      "removed_calls": 1238
+    }
+  },
+  "tutor": {
+    "course_hash_groups": 30,
+    "multiple_course_thread_ids": 115,
+    "multiple_course_thread_rows": 279,
+    "multiple_course_thread_users": 52,
+    "multiple_user_thread_ids": 0,
+    "repeated_groups_with_varying_prompt_length": 192,
+    "repeated_scoped_groups": 192,
+    "same_user_course_thread_hash_groups": 1073,
+    "thread_ids": 953,
+    "users": 60
+  },
+  "utc_bounds": [
+    "2026-10-05T02:07:00.000Z",
+    "2026-10-10T00:01:33.000Z"
+  ]
+}
